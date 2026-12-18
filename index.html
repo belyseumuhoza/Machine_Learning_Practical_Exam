@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive access page for Isoko customer segmentation and Rwanda water service-zone clustering analyses.">
+  <title>Data Analysis Projects | Home</title>
+  <style>
+    :root { --navy:#001f3f; --blue:#0879c9; --light:#f3f7fb; --text:#203044; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--text); background:var(--light); }
+    header { background:linear-gradient(120deg,#001f3f,#075b91); color:white; padding:26px max(6%,calc((100% - 1120px)/2)); }
+    .brand { font-size:14px; letter-spacing:1.5px; text-transform:uppercase; opacity:.85; }
+    nav { display:flex; gap:20px; flex-wrap:wrap; margin-top:18px; }
+    nav a { color:white; text-decoration:none; font-weight:bold; }
+    nav a:hover { text-decoration:underline; }
+    main { max-width:1120px; margin:48px auto; padding:0 22px; }
+    .intro { max-width:720px; margin-bottom:32px; }
+    h1 { font-size:clamp(30px,5vw,44px); margin:12px 0; color:var(--navy); }
+    .intro p { line-height:1.7; color:#526477; font-size:17px; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:22px; }
+    .card { background:white; border:1px solid #e1e9f0; border-radius:14px; padding:26px; box-shadow:0 8px 24px rgba(0,31,63,.06); display:flex; flex-direction:column; }
+    .tag { color:var(--blue); font-size:12px; font-weight:bold; text-transform:uppercase; letter-spacing:1px; }
+    h2 { color:var(--navy); margin:12px 0; font-size:23px; }
+    .card p { line-height:1.65; color:#5b6b7c; flex:1; }
+    .button { display:inline-block; margin-top:18px; padding:12px 17px; border-radius:8px; background:var(--blue); color:white; text-decoration:none; font-weight:bold; text-align:center; }
+    .button:hover { background:var(--navy); }
+    .note { margin-top:30px; padding:16px 18px; background:#e8f2fb; border-left:4px solid var(--blue); border-radius:7px; line-height:1.6; }
+    footer { text-align:center; color:#738195; padding:25px; font-size:13px; }
+    @media(max-width:600px){ main{margin:30px auto;} header{padding:22px;} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Data Analysis Portfolio</div>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="isoko_customer_analysis.html">Isoko Analysis</a>
+      <a href="water_service_zone_analysis.html">Water Zones Analysis</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="tag">Machine Learning · Unsupervised Learning</div>
+      <h1>Data Analysis Projects</h1>
+      <p>Welcome. This page brings together two practical analysis projects. Select a project below to open its full analysis, including the notebook explanations, results and visualisations.</p>
+    </section>
+
+    <section class="cards" aria-label="Available projects">
+      <article class="card">
+        <div class="tag">Question 1</div>
+        <h2>Isoko Supermarket Customer Segmentation</h2>
+        <p>Explores customer data and applies K-Means, hierarchical clustering and Principal Component Analysis (PCA) to identify customer segments.</p>
+        <a class="button" href="isoko_customer_analysis.html">Open customer analysis</a>
+      </article>
+
+      <article class="card">
+        <div class="tag">Question 2</div>
+        <h2>Rwanda Water Service-Zone Clustering</h2>
+        <p>Analyses water service-zone indicators, groups zones using K-Means clustering and uses PCA to examine the main patterns in the data.</p>
+        <a class="button" href="water_service_zone_analysis.html">Open water-zone analysis</a>
+      </article>
+    </section>
+
+    <div class="note">
+      <strong>How to use:</strong> Keep this <code>index.html</code> file and both analysis HTML files in the same folder. Open <code>index.html</code> in a browser, then select either project.
+    </div>
+  </main>
+
+  <footer>Data Analysis Projects · Unsupervised Learning</footer>
+</body>
+</html>
